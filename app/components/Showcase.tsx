@@ -1,56 +1,93 @@
 'use client';
 
-import { useState } from 'react';
-import { motion } from 'framer-motion';
+import { useState, useMemo } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { DepartmentGroup, Project } from '@/app/types';
 import ProjectCard from './ProjectCard';
 import ProjectModal from './ProjectModal';
+import { cn } from '@/app/lib/utils';
+
+const DEPARTMENTS = [
+  { id: 'ALL', label: 'All Projects' },
+  { id: 'CS', label: 'CS' },
+  { id: 'IT', label: 'IT' },
+  { id: 'MECH', label: 'MECH' },
+  { id: 'EC', label: 'EC' },
+  { id: 'CIVIL', label: 'CIVIL' },
+  { id: 'EEE', label: 'EEE' },
+  { id: 'SAFETY', label: 'SAFETY' },
+];
 
 export default function Showcase({ data }: { data: DepartmentGroup[] }) {
-    const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const [activeTab, setActiveTab] = useState('ALL');
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
-    if (!data || data.length === 0) {
-        return (
-            <div className="max-w-7xl mx-auto px-4 py-12 text-center text-zinc-500">
-                No projects found. Please check the data source.
-            </div>
-        );
+  // Normalize and filter projects based on active tab
+  const filteredProjects = useMemo(() => {
+    const allProjects = data.flatMap(g => g.projects);
+
+    if (activeTab === 'ALL') {
+      return allProjects;
     }
 
-    return (
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            {data.map((dept) => (
-                <section key={dept.name} className="mb-16">
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        className="mb-8 flex items-end gap-4 border-b border-zinc-200 dark:border-zinc-800 pb-4"
-                    >
-                        <h2 className="text-3xl font-bold text-zinc-900 dark:text-white">
-                            {dept.name}
-                        </h2>
-                        <span className="text-zinc-500 mb-1">
-                            {dept.projects.length} Project{dept.projects.length !== 1 && 's'}
-                        </span>
-                    </motion.div>
+    return allProjects.filter(p => p.department === activeTab);
+  }, [data, activeTab]);
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        {dept.projects.map((project) => (
-                            <ProjectCard
-                                key={project.id}
-                                project={project}
-                                onClick={() => setSelectedProject(project)}
-                            />
-                        ))}
-                    </div>
-                </section>
-            ))}
+  return (
+    <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-12 py-12 min-h-screen">
+      {/* Tabs */}
+      <div className="flex flex-wrap justify-center gap-2 mb-12">
+        {DEPARTMENTS.filter(dept => {
+          if (dept.id === 'ALL') return true;
+          return data.flatMap(g => g.projects).some(p => p.department === dept.id);
+        }).map((dept) => (
+          <button
+            key={dept.id}
+            onClick={() => setActiveTab(dept.id)}
+            className={cn(
+              "px-6 py-2 rounded-sm text-sm font-bold uppercase tracking-wider transition-all duration-300 border",
+              activeTab === dept.id
+                ? "bg-emerald-400 text-black border-emerald-400 shadow-[0_0_20px_rgba(52,211,153,0.3)]"
+                : "bg-black/50 text-zinc-500 border-zinc-800 hover:border-emerald-800 hover:text-zinc-300"
+            )}
+          >
+            {dept.label}
+          </button>
+        ))}
+      </div>
 
-            <ProjectModal
-                project={selectedProject}
-                onClose={() => setSelectedProject(null)}
-            />
-        </div>
-    );
+      {/* Projects Grid */}
+      <div className="min-h-[400px]">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={activeTab}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            transition={{ duration: 0.3 }}
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+          >
+            {filteredProjects.length > 0 ? (
+              filteredProjects.map((project) => (
+                <ProjectCard
+                  key={project.id}
+                  project={project}
+                  onClick={() => setSelectedProject(project)}
+                />
+              ))
+            ) : (
+              <div className="col-span-full flex flex-col items-center justify-center py-20 text-zinc-600">
+                <p className="text-xl">No projects found for {activeTab}</p>
+              </div>
+            )}
+          </motion.div>
+        </AnimatePresence>
+      </div>
+
+      <ProjectModal
+        project={selectedProject}
+        onClose={() => setSelectedProject(null)}
+      />
+    </div>
+  );
 }

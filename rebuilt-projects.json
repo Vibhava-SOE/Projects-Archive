@@ -1,0 +1,671 @@
+[
+  {
+    "id": "manual-1770820788882",
+    "title": "AdSage AI – AI-Powered Marketing Intelligence for Smarter Social Media Decisions",
+    "department": "CS",
+    "shortDescription": "AdSage AI is a marketing intelligence dashboard designed to help brands and content creators make smarter, data-driven social media decisions. Instead of relying solely on intuition or post-campaign a...",
+    "detailedDescription": "AdSage AI is a marketing intelligence dashboard designed to help brands and content creators make smarter, data-driven social media decisions. Instead of relying solely on intuition or post-campaign analytics, the platform enables teams to predict campaign performance, analyze audience sentiment, and optimize content both before and after launch.\nThe system addresses a key challenge in modern digital marketing: campaigns are costly, fast-paced, and unpredictable, often going live without clear insight into how different audience segments will respond. AdSage AI solves this by using multi-persona AI agents to simulate realistic audience reactions—such as Gen-Z users, working professionals, and strategic decision-makers—providing actionable insights for creative validation, performance analysis, and rapid optimization. This bridges the gap between creative intuition and strategic marketing intelligence.",
+    "techStack": "Hardware: Cloud-based infrastructure (no dedicated hardware dependency)\nSoftware:\nFrontend: HTML5, CSS3 (Glassmorphism UI), Vanilla JavaScript\nBackend: Python (Flask) for APIs and agent orchestration\nAI & Intelligence Layer:\nGoogle Gemini 2.5 Flash for multimodal reasoning, sentiment analysis, and strategic insights\nGoogle Imagen 3 for AI-generated visual creatives\nCustom multi-agent system (Youth Agent, Adult Professional Agent, Chief Strategist)",
+    "breakthroughs": "Implemented a multi-persona AI agent system to simulate realistic audience feedback\nEnabled pre-launch creative validation and post-launch performance analysis\nReduced reliance on manual A/B testing through AI-driven insights\nDelivered a lightweight, fast, and modular marketing intelligence dashboard",
+    "futureScope": "Integration with real-time engagement metrics and advertising platform APIs\nExpansion to additional platforms such as X (Twitter), YouTube, and ad networks\nTeam-level dashboards for agencies managing multiple brands\nAutomated campaign optimization using historical performance data\nWhite-label SaaS offering for startups and digital marketing agencies",
+    "students": [
+      {
+        "name": "Sajadh Hussain Mallah",
+        "email": "Shuxi1314k@gmail.com"
+      },
+      {
+        "name": "Keerthana D",
+        "email": "dskeerthana07@gmail.com"
+      },
+      {
+        "name": "Afnash Ali",
+        "email": "iamafnash@gmail.com"
+      },
+      {
+        "name": "Ruvais P",
+        "email": "ruvaispuv@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770821032730",
+    "title": "AutoFlow — Intelligent Developer Platform",
+    "department": "CS",
+    "shortDescription": "AutoFlow is an end-to-end Intelligent Developer Platform that unifies CI/CD automation and agent-driven observability into a single visual, workflow-based system. It simplifies the setup of continuous...",
+    "detailedDescription": "AutoFlow is an end-to-end Intelligent Developer Platform that unifies CI/CD automation and agent-driven observability into a single visual, workflow-based system. It simplifies the setup of continuous integration and deployment pipelines while transforming raw system metrics, logs, and traces into clear, actionable insights using AI agents. By eliminating manual pipeline configuration and reducing the effort required to investigate system issues, AutoFlow helps development teams ship faster and operate more reliably.\nThe platform addresses two major challenges faced by modern engineering teams: the complexity of configuring CI/CD pipelines and the lack of actionable answers from traditional observability tools. AutoFlow replaces error-prone YAML-based pipelines with visual workflows and augments monitoring with intelligent agents that explain failures, performance degradation, and recommended fixes—turning DevOps and observability into a guided, intelligent process rather than a manual one.",
+    "techStack": "Hardware: Cloud-based infrastructure (no dedicated hardware dependency)\nSoftware:\nFrontend: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4, Radix UI, @xyflow/react (React Flow), @dnd-kit\nBackend: FastAPI (Python 3.11+), Prometheus metric ingestion and parsers\nAI & Intelligence Layer:\nGoogle Gemini Flash for log analysis, correlation, synthesis, and explanations\nMulti-agent architecture (Health Agent, Investigator Agent, Reliability Agent, Alert Agent, Supervisor Agent)\nInfrastructure:\nPrometheus-based cloud-agnostic ingestion\nOptional OpenTelemetry support\nSecure design with no direct Kubernetes access",
+    "breakthroughs": "Unified visual CI/CD automation and observability in a single platform\nReplaced manual YAML-based pipelines with workflow-driven automation\nImplemented multi-agent AI system to analyze logs, metrics, and failures\nProvided clear explanations and prioritized recommendations during incidents\nDesigned a secure, cloud-agnostic observability architecture",
+    "futureScope": "Auto-remediation workflows for common failures\nAdvanced cross-agent correlation and root-cause analysis\nEnterprise-grade integrations and access controls\nCustom agents for security, cost optimization, and reliability analysis\nSaaS, enterprise, and on-prem deployment options",
+    "students": [
+      {
+        "name": "Sajadh Hussain Mallah",
+        "email": "huxi1314k@gmail.com"
+      },
+      {
+        "name": "Keerthana D S",
+        "email": "dskeerthana07@gmail.com"
+      },
+      {
+        "name": "Afnash Ali",
+        "email": "iamafnash@gmail.com"
+      },
+      {
+        "name": "Ruvais P",
+        "email": "ruvaispuv@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770821209260",
+    "title": "Beyond Muscle: The Fascial Perspective",
+    "department": "CS",
+    "shortDescription": "Beyond Muscle: The Fascial Perspective is an interdisciplinary educational project that challenges the traditional muscle-centric view of the human body. It focuses on fascia—the continuous connective...",
+    "detailedDescription": "Beyond Muscle: The Fascial Perspective is an interdisciplinary educational project that challenges the traditional muscle-centric view of the human body. It focuses on fascia—the continuous connective tissue network—as a primary system influencing posture, movement efficiency, nervous system regulation, and emotional wellbeing. By integrating modern fascia research with traditional movement systems, the project offers a holistic and functionally accurate understanding of how the human body moves, adapts, and coordinates as a unified whole.\nThe project is designed as a classroom-based learning experience that combines anatomical theory with embodied movement awareness, helping learners move beyond isolated muscle models toward an integrated, systems-based perspective of human movement.",
+    "techStack": "Hardware: Classroom teaching setup, presentation equipment, demonstration space\nSoftware: Educational presentation tools, anatomical reference materials, multimedia learning resources",
+    "breakthroughs": "Reframed human movement education from a muscle-centric to a fascia-centric model\nConnected modern anatomical research with experiential and embodied movement practices\nImproved understanding of posture, force transmission, and whole-body coordination\nHighlighted the role of fascia in sensory perception, resilience, and emotional regulation",
+    "futureScope": "Development of structured curricula and learning modules\nIntegration into physiotherapy, sports science, yoga, and movement education programs\nWorkshops and teacher-training sessions\nExpansion into digital learning content and interactive anatomy tools",
+    "students": [
+      {
+        "name": "Benzo Benno",
+        "email": "benzoclay@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770821333872",
+    "title": "College Verse — Map Your Campus, Own the Experience",
+    "department": "CS",
+    "shortDescription": "College Verse is an EduGaming platform designed to help college students showcase their campus culture and connect with peers in an interactive virtual environment. The platform addresses the lack of ...",
+    "detailedDescription": "College Verse is an EduGaming platform designed to help college students showcase their campus culture and connect with peers in an interactive virtual environment. The platform addresses the lack of a dedicated space where students can represent their campuses, socialize, and participate in shared activities beyond traditional social media.\nThrough College Verse, students can create and customize virtual maps of their college campuses, interact with others using text or voice chat, and take part in events, tournaments, and campus-based activities. The platform also offers exclusive content and cosmetic skins, enhancing engagement and personalization. By combining gaming mechanics with social interaction, College Verse promotes campus pride, collaboration, and community building.",
+    "techStack": "Hardware: Personal computers and mobile devices\nSoftware:\nFrontend: Unity (PC and Mobile platforms)\nBackend: Firebase\nAuthentication: College ID–based authentication",
+    "breakthroughs": "Created an interactive EduGaming platform centered on campus identity\nEnabled user-generated campus maps and virtual college environments\nIntegrated real-time text and voice communication\nDesigned a safe, moderated environment for inter-college interaction and events",
+    "futureScope": "Onboarding additional colleges and universities\nExpansion of in-game events, tournaments, and collaborative activities\nIntroduction of advanced customization and monetization options\nCross-college competitions and global campus festivals\nEnhanced moderation and analytics tools",
+    "students": [
+      {
+        "name": "Sivadarsh P Dinesh"
+      },
+      {
+        "name": "",
+        "email": "sivadarshpdinesh@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770821474748",
+    "title": "ECHO — Intelligent Silent Alert System",
+    "department": "CS",
+    "shortDescription": "ECHO is an AI-powered silent communication system designed to ensure that critical announcements are never missed, even in high-noise environments such as airports, factories, and railway stations. Tr...",
+    "detailedDescription": "ECHO is an AI-powered silent communication system designed to ensure that critical announcements are never missed, even in high-noise environments such as airports, factories, and railway stations. Traditional audio-based alerts often fail due to ambient noise, language barriers, or accessibility limitations, leaving many users—especially hearing-impaired individuals—at risk of missing important information.\nECHO addresses this challenge by intelligently listening to spoken announcements, filtering background noise, understanding context, and converting them into prioritized, simplified, and translated silent alerts. These alerts are delivered across multiple platforms, including smartphones, wearables, and web dashboards, ensuring timely and inclusive communication for all users.",
+    "techStack": "Hardware: Microphones, mobile devices, wearables, display systems\nSoftware:\nGoogle Speech API with Sphinx fallback\nReal-time speech processing and noise filtering system\nDynamic noise calibration and adaptive energy threshold algorithms\nContinuous speech listening and contextual analysis",
+    "breakthroughs": "Enabled silent, real-time delivery of critical announcements in noisy environments\nImproved accessibility for hearing-impaired individuals\nImplemented adaptive noise handling for accurate speech capture\nSupported multilingual and context-aware alert generation",
+    "futureScope": "Integration with public address systems in airports, factories, and transport hubs\nExpansion to additional languages and regional dialects\nAdvanced AI-based prioritization for emergency vs. informational alerts\nWearable-specific optimizations (smartwatches, AR glasses)\nAnalytics dashboards for authorities to track alert delivery and response",
+    "students": [
+      {
+        "name": "Muhammed Rahil Nazar",
+        "email": "nazarrahil0000@gmail.com"
+      },
+      {
+        "name": "Sanjay Subhash",
+        "email": "sanjaysubhashhima@gmail.com"
+      },
+      {
+        "name": "Nithin Augustine",
+        "email": "nithinaug@gmail.com"
+      },
+      {
+        "name": "Anees PC",
+        "email": "pcanees26@gmail.com"
+      },
+      {
+        "name": "Niveth V M",
+        "email": "nivethxvm@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770827958803",
+    "title": "SIGNTUBE — Real-Time Sign Language Accessibility for Digital Media",
+    "department": "CS",
+    "shortDescription": "SIGNTUBE is a browser-based accessibility platform that converts spoken audio from digital content into real-time sign language interpretation using on-screen avatars. Unlike traditional accessibility...",
+    "detailedDescription": "SIGNTUBE is a browser-based accessibility platform that converts spoken audio from digital content into real-time sign language interpretation using on-screen avatars. Unlike traditional accessibility solutions that rely primarily on subtitles, SIGNTUBE focuses on sign-language-first communication, enabling deaf and hard-of-hearing users to engage with videos, educational resources, and online media in a more natural, visual, and independent way.\nThe platform addresses key accessibility gaps where subtitles alone are insufficient—such as fast-paced lectures, technical content, or situations where tone, emotion, and context matter. By synchronizing spoken audio with real-time sign language visualization, SIGNTUBE improves comprehension and inclusivity across digital learning and communication environments.",
+    "techStack": "Hardware: Standard personal computers and internet-enabled devices\nSoftware:\nBrowser extension architecture\nReal-time audio capture from video playback\nSpeech-to-text processing pipeline\nSign language rendering using animated on-screen avatars",
+    "breakthroughs": "Enabled real-time conversion of audio content into sign language\nMoved beyond subtitle-based accessibility to sign-language-first interaction\nImproved comprehension for deaf and hard-of-hearing users\nProvided an independent and visual way to access digital media",
+    "futureScope": "Support for multiple sign languages (ISL, ASL, BSL, etc.)\nEnhanced avatar expressiveness for emotion and context\nIntegration with major video platforms and e-learning systems\nOffline or low-bandwidth support\nAI-driven personalization based on user preferences",
+    "students": [
+      {
+        "name": "Ebin Amson",
+        "email": "ebinamson91@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770828112553",
+    "title": "Steganography Web Application — Secure Message Concealment Using Image-Based LSB Encoding",
+    "department": "CS",
+    "shortDescription": "This project is a web-based steganography application that enables users to securely hide and extract text messages within digital images using Least Significant Bit (LSB) encoding. Unlike traditional...",
+    "detailedDescription": "This project is a web-based steganography application that enables users to securely hide and extract text messages within digital images using Least Significant Bit (LSB) encoding. Unlike traditional encryption, which protects message content but reveals the existence of communication, this system focuses on concealing the presence of data itself. By embedding information at the pixel level, the application preserves the visual integrity of the original image while enabling covert communication.\nThe project demonstrates practical applications of information security concepts such as data hiding, privacy-preserving communication, and digital watermarking. It also serves as an educational tool for understanding how low-level image manipulation can be used to securely embed and retrieve hidden data.",
+    "techStack": "Hardware: Standard personal computers and internet-enabled devices\nSoftware:\nBackend: Flask (Python) with structured routing for encoding, decoding, and error handling\nImage Processing: PIL / Pillow for pixel-level manipulation and RGB image validation\nFrontend: HTML templates, responsive CSS, Ionicons for UI consistency\nCore Algorithm:\nLeast Significant Bit (LSB) steganography\nBinary encoding (8-bit per character)\nSignature-based message validation\nEnd-of-message marker embedding",
+    "breakthroughs": "Successfully implemented image-based LSB steganography for covert communication\nEnsured imperceptible data embedding while maintaining image quality\nDesigned robust encoding and decoding workflows with data integrity checks\nImplemented comprehensive error handling and validation mechanisms",
+    "futureScope": "Support for additional image formats beyond RGB\nEncryption of message content before embedding\nIntegration of digital watermarking and tamper detection\nBatch processing and API-based usage\nExtension toward advanced information-hiding and security systems",
+    "students": [
+      {
+        "name": "Falah Ahmed",
+        "email": "kpfalah99@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770829317356",
+    "title": "Line Follower Cart",
+    "department": "EC",
+    "shortDescription": "The Line Follower Cart is an autonomous, sensor-driven robotic system developed as part of a Knowledge Fest exhibition to demonstrate the practical application of embedded systems, electronics, and re...",
+    "detailedDescription": "The Line Follower Cart is an autonomous, sensor-driven robotic system developed as part of a Knowledge Fest exhibition to demonstrate the practical application of embedded systems, electronics, and real-time control logic. The cart is designed to detect and follow a predefined path—typically a contrasting line on a surface—without any human intervention.\nUsing IR sensors and a microcontroller-based decision-making system, the cart continuously senses the path, processes sensor inputs in real time, and adjusts motor speed and direction to stay aligned with the line. This project serves as a foundational model for understanding automated navigation systems commonly used in industrial automation, smart transportation, and robotics research.",
+    "techStack": "Hardware:\nMicrocontroller\nIR sensor modules\nDC motors\nMotor driver module (L298N / L293D)\nBattery-based power supply\nChassis and wheels\nConnecting wires and breadboard / PCB\nSoftware:\nEmbedded C / Arduino-based control program\nReal-time sensor data processing and motor control logic",
+    "breakthroughs": "Successfully demonstrated fully autonomous line-following behavior\nImplemented real-time sensor feedback and corrective motor control\nAchieved smooth navigation using simple yet effective control logic\nBuilt a compact, low-power, and scalable robotic system",
+    "futureScope": "Integration of additional sensors for obstacle detection\nSpeed optimization using PID-based control algorithms\nWireless monitoring and control\nExtension to maze-solving or multi-path navigation systems\nAdaptation for industrial AGVs and smart robotics applications",
+    "students": [
+      {
+        "name": "Christina",
+        "email": "christina.22chris@gmail.com"
+      },
+      {
+        "name": "Midhun Sankar",
+        "email": "sarovaram354@gmail.com"
+      },
+      {
+        "name": "Adhil P",
+        "email": "adhilpdinuraj@gmail.com"
+      },
+      {
+        "name": "Adithyan",
+        "email": "Adithyanmp24@gmail.com"
+      },
+      {
+        "name": "Wazeem Shamil",
+        "email": "wazzeem009@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770829147387",
+    "title": "PCB Showcasing – Understanding Internal Hardware Architecture",
+    "department": "EC",
+    "shortDescription": "The PCB Showcasing project presents the internal printed circuit boards (PCBs) of commonly used electronic and networking devices, including a Cathode Ray Oscilloscope (CRO), Function Generator, Power...",
+    "detailedDescription": "The PCB Showcasing project presents the internal printed circuit boards (PCBs) of commonly used electronic and networking devices, including a Cathode Ray Oscilloscope (CRO), Function Generator, Power Supply Unit, and a Wi-Fi Router. By exposing and studying the internal circuitry of these devices, the project helps learners gain a deeper understanding of hardware architecture, component placement, and system-level integration.\nThis hands-on demonstration bridges theoretical electronics concepts with real-world hardware design, enabling students to visualize how individual components work together to perform complex functions in laboratory instruments and networking equipment.",
+    "techStack": "Hardware:\nCRO internal PCB\nFunction Generator PCB\nRegulated Power Supply Unit PCB\nWi-Fi Router PCB\nElectronic components (resistors, capacitors, ICs, transformers, regulators, RF modules)\nSoftware:\nNot applicable (hardware-focused educational project)",
+    "breakthroughs": "Enabled practical understanding of internal PCB layouts and component integration\nDemonstrated signal generation, signal visualization, power regulation, and networking hardware design\nImproved conceptual clarity of how laboratory and communication devices function internally\nEnhanced hands-on learning in electronics and hardware systems",
+    "futureScope": "Inclusion of additional devices such as microcontroller boards and embedded systems\nDetailed PCB analysis using schematics and block diagrams\nComparative study of analog vs. digital circuit design\nIntegration with simulation tools for circuit behavior analysis",
+    "students": [
+      {
+        "name": "Kadiya Abdul Gafoor"
+      },
+      {
+        "name": "Roshna Palatty Santhosh"
+      },
+      {
+        "name": "Vandhana S"
+      },
+      {
+        "name": "Midhun Shankar"
+      },
+      {
+        "name": "Muhammed Jazil"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770829602360",
+    "title": "Smart Nutri Cart",
+    "department": "EC",
+    "shortDescription": "Smart Nutri Cart is an ESP32-powered smart shopping cart system designed to assist customers in making healthier food choices at the point of purchase. The device mounts directly onto a shopping cart ...",
+    "detailedDescription": "Smart Nutri Cart is an ESP32-powered smart shopping cart system designed to assist customers in making healthier food choices at the point of purchase. The device mounts directly onto a shopping cart and provides real-time nutritional analysis of packaged food products based on user-selected lifestyle concerns such as diabetes, cholesterol, and hypertension.\nCustomers select their health concern and severity level (mild, moderate, or severe) using onboard controls, then scan a product’s barcode. The system fetches nutritional data from an online database, evaluates it against health-specific thresholds, and instantly displays risk warnings or recommendations on an LCD screen. If a product is deemed risky, the system suggests healthier alternatives, helping users manage diet-sensitive conditions more effectively during everyday shopping.",
+    "techStack": "Hardware:\nESP32 DevKit V1 (main controller, Wi-Fi access point, data processing)\n16×2 LCD with I2C module (user feedback display)\nTactile push buttons (health concern, severity selection, reset)\nBarcode scanner (currently implemented via a smartphone interface)\nUSB Type-C power supply\nBreadboard and jumper wires\nSoftware:\nArduino IDE for ESP32 development\nESP32 Core Board Package (v3.0.0)\nLiquidCrystal I2C Library (v1.1.4)\nESPAsyncWebServer Library (v1.2.3)\nOpen Food Facts API for nutritional data retrieval",
+    "breakthroughs": "Developed a functional ESP32-based prototype integrated directly into a shopping cart\nEnabled real-time nutritional risk assessment for diabetes, cholesterol, and hypertension\nEliminated the need for manual label reading or external smartphone apps\nSuccessfully integrated barcode scanning with live API-based nutrition analysis\nDelivered instant, user-friendly feedback and healthier alternatives at the point of sale",
+    "futureScope": "Replace physical buttons and character LCD with a unified touchscreen interface\nIntegrate AI-based models for smarter and more personalized food recommendations\nSupport multiple health concerns simultaneously\nExpand the system to cover additional dietary and lifestyle conditions\nScale the solution for wider commercial and retail applications",
+    "students": [
+      {
+        "name": "Nile V Sajan",
+        "email": "nilevsajan@gmail.com"
+      },
+      {
+        "name": "Parvathy M",
+        "email": "parvathymanjusha@gmail.com"
+      },
+      {
+        "name": "Gaurinandana A",
+        "email": "gaurianitha@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770852627309",
+    "title": "E-VOTE: Decentralized Real-Time Voting Application",
+    "department": "IT",
+    "shortDescription": "E-VOTE is a secure, decentralized voting platform that eliminates the need for central servers by leveraging GUN.js. It ensures real-time vote synchronization, offline capability, and end-to-end encryption for tamper-proof election results.",
+    "detailedDescription": "E-VOTE addresses the security and reliability concerns of centralized voting systems by implementing a peer-to-peer architecture. Users authenticate via a secure login system to cast their votes, which are then propagated through the network using GUN.js, a decentralized graph database engine. \n\nUnlike traditional apps relying on central servers (like Firebase), E-VOTE functions as a community-run ecosystem where data is encrypted and distributed. This ensures that the system works offline and syncs automatically when connectivity is restored, providing a perfect and secure calculation of results that is resilient to server downtime or centralized manipulation.",
+    "techStack": "Core Engine: GUN.js (Decentralized, real-time graph database)\nLanguages: JavaScript, HTML5, CSS3\nAuthentication: Custom User ID/Password secure login\nSecurity: End-to-End Encryption (E2EE)\nArchitecture: Peer-to-Peer (P2P), Offline-first\nVersion Control: GitHub",
+    "breakthroughs": "Successfully replaced centralized backend dependencies with a decentralized graph database (GUN.js)\nImplemented offline-first functionality allowing votes to be cast without active internet and synced later\nAchieved real-time data propagation across the network without a single point of failure\nEnsured data integrity through client-side encryption mechanisms",
+    "futureScope": "Integration of Blockchain for immutable audit trails\nBiometric authentication (Fingerprint/FaceID) for enhanced voter verification\nDevelopment of a progressive web app (PWA) for wider mobile accessibility\nAdvanced data visualization dashboard for election moderators\nScaling the decentralized network to support large-scale municipal or state elections",
+    "students": [
+      {
+        "name": "Nandagopal SB",
+        "email": "nandagopal.nsb@gmail.com"
+      },
+      {
+        "name": "Maria Alex Chakola",
+        "email": "mariaalexchakola@gmail.com"
+      },
+      {
+        "name": "Sanjay",
+        "email": "Not Provided"
+      },
+      {
+        "name": "Rahul",
+        "email": "Not Provided"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770853118823",
+    "title": "Inclusify: Web Accessibility Chrome Extension",
+    "department": "IT",
+    "shortDescription": "Inclusify is a Chrome extension designed to make the web accessible for users with visual, cognitive, and reading challenges. It features tools for chromophobia, dyslexia support, and WCAG compliance scanning.",
+    "detailedDescription": "Inclusify aims to bridge the digital divide by providing a suite of accessibility tools directly within the browser. It addresses specific needs such as Chromophobia (fear of colors) by offering grayscale and desaturation filters, and supports users with Dyslexia through specialized fonts and adjustable text spacing. \n\nFor cognitive disabilities, the extension includes features like reading masks and a large cursor to improve focus. Beyond user assistance, Inclusify also serves a diagnostic purpose by integrating WCAG compliance scanning using axe-core, allowing for the detection of accessibility issues on any webpage. Built on the modern Manifest V3 architecture, it ensures performance and privacy while delivering a more inclusive internet experience.",
+    "techStack": "Frontend Framework: Svelte 5\nLanguage: TypeScript\nPlatform: Chrome Extension (Manifest V3)\nBuild Tool: Vite\nTesting Engine: axe-core (for accessibility auditing)",
+    "breakthroughs": "Successfully integrated the axe-core engine for real-time accessibility auditing within a browser extension\nImplemented specialized color-filtering algorithms to support users with Chromophobia\nDeveloped a lightweight, non-intrusive UI using Svelte 5 optimized for Manifest V3 constraints\nCombined multiple assistive technologies (Dyslexia aids, contrast modes, cognitive supports) into a single tool",
+    "futureScope": "Expand compatibility to Firefox, Edge, and Safari browsers\nIntegrate AI-powered image recognition to automatically generate Alt-text for missing descriptions\nImplement Text-to-Speech (TTS) and Speech-to-Text features for broader accessibility\nAdd user profile synchronization to save accessibility preferences across different devices\nSupport multi-language interfaces for global user reach",
+    "students": [
+      {
+        "name": "K H Aysha",
+        "email": "ayshaharis144@gmail.com"
+      },
+      {
+        "name": "K V Trisha Gautam",
+        "email": "kvtrishagautam@gmail.com"
+      },
+      {
+        "name": "Koiloth Khadeeja Hiba",
+        "email": "koilothkhadeejahiba@gmail.com"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770820536303",
+    "title": "IoT-Based Drainage Monitoring and Flood Alert System",
+    "department": "IT",
+    "shortDescription": "Urban flooding in Ernakulam is a recurring problem caused by heavy monsoon rainfall, clogged or unmonitored drainage systems, and delayed manual inspections that are inefficient and prone to human err...",
+    "detailedDescription": "Urban flooding in Ernakulam is a recurring problem caused by heavy monsoon rainfall, clogged or unmonitored drainage systems, and delayed manual inspections that are inefficient and prone to human error. Such flooding leads to property damage, health hazards due to waterborne diseases, and major traffic disruptions. Drainage blockages can cause flooding within a short time, making early detection critical.\nThis project aims to address these challenges by building an automated, IoT-enabled drainage monitoring and flood alert system. The system continuously monitors drainage conditions in real time, detects blockages, predicts potential flooding scenarios, and sends instant alerts to authorities for rapid response. The long-term vision is to make Kerala’s cities flood-resilient through data-driven environmental intelligence and to develop environmental indicators for sustainability and ecological footprint assessment of urban areas.\nThe project began with acquiring the original academic prototype of Project Flood from the CUSAT IT Division and has since evolved into a functional, real-time monitoring solution under expert guidance. A working prototype has been developed with integrated IoT hardware, a live dashboard, and alert mechanisms. The project is currently incubated under CITTIC (CUSAT) and is expanding toward a full-fledged urban flood management and ecological footprint assessment startup.",
+    "techStack": "Hardware:\nUltrasonic sensors for water level measurement\nFlow sensors for water velocity measurement\nESP8266 NodeMCU and Arduino UNO SMD for data collection and transmission\n433 MHz RF module for wireless communication\nSoftware:\nReactJS-based real-time monitoring dashboard\nFirebase and Adafruit IO for data storage and live data handling\nMQTT protocol for IoT communication\nJavaScript (Chart.js) for analytics and visualization\nGoogle Maps API and Leaflet with OpenStreetMap for geospatial visualization\nPython for backend processing\nArduino IDE and VS Code as development tools",
+    "breakthroughs": "Developed and tested a working IoT prototype near CUSAT\nImplemented real-time data fetching from IoT nodes to cloud platforms\nBuilt a live, web-based dashboard with Google Maps integration\nEnabled sensor-based, color-coded alerts (safe, warning, alert levels)\nImplemented real-time correlation graphs for water level and flow rate\nEnsured secure data handling with encryption and access control\nDeveloped a change detection AI model using satellite imagery to track urban expansion, encroachment, and environmental changes",
+    "futureScope": "Expand data collection to include rainfall, humidity, and weather forecasts\nDevelop machine learning–based predictive flood models\nProvide pre-flood alerts 2–3 hours in advance for high-risk zones\nIntegrate GIS-based, zone-wise flood prediction\nUse federated learning to securely combine data from multiple cities\nSend automated alerts to disaster management authorities, municipal drainage teams, and local residents via mobile apps and SMS\nExtend the change detection model for urban expansion monitoring\nAdd water quality monitoring for drainage systems\nDevelop a smart mosquito density detection system",
+    "students": [
+      {
+        "name": "Adithya Krishnan KS",
+        "email": "adithyak847@gmail.com"
+      },
+      {
+        "name": "Amal Mathew Abraham",
+        "email": "amal.mathew2225@gmail.com"
+      },
+      {
+        "name": "Ashmith Babu",
+        "email": "ashmithb796@gmail.com"
+      },
+      {
+        "name": "Jesse Sathyadas",
+        "email": "jessemonu999@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "manual-1770853260906",
+    "title": "KadalConnect: Coastal Experience & Tourism Platform",
+    "department": "IT",
+    "shortDescription": "KadalConnect is a digital ecosystem designed to bridge the gap between travelers and authentic coastal experiences. It connects visitors directly with local communities for cultural immersion, sustainable tourism, and commerce.",
+    "detailedDescription": "KadalConnect addresses the critical challenge of inaccessibility and information fragmentation regarding authentic coastal traditions. While current travel platforms focus heavily on commercial bookings, indigenous coastal practices remain undocumented and hard to access. \n\nThis project establishes a unified digital platform that facilitates direct interaction between visitors and coastal communities. It features a Coastal Programs Calendar for planning trips around real-time events, an AI-powered cultural guide for local insights, and a dedicated marketplace for artisans. By promoting \"slow tourism,\" the platform aims to preserve cultural heritage, provide economic empowerment to local hosts by removing intermediaries, and bring underserved coastal areas into the modern digital economy.",
+    "techStack": "Frontend: React, JavaScript, Tailwind CSS\nBackend: Supabase\nAI Integration: Custom AI Chatbot for cultural/seasonal guidance\nVersion Control: GitHub",
+    "breakthroughs": "Developed a specialized Coastal Programs Calendar to map seasonal and cultural events\nIntegrated a custom AI Chatbot to answer queries on sea conditions and local traditions\nCreated a direct-to-consumer marketplace for indigenous coastal products (e.g., shell lampshades)\nImplemented a \"slow tourism\" booking model focusing on homestays and community immersion",
+    "futureScope": "Expand the platform to cover coastal regions across the entire state/country\nIntegrate real-time weather and tide data APIs for tourist safety\nDevelop a mobile application for on-the-go access\nPartner with state tourism departments for official certification of homestays\nImplement multi-language support for international travelers",
+    "students": [
+      {
+        "name": "Ajay Shyam Sundar",
+        "email": "Ajay7pushparaj@gmail.com"
+      },
+      {
+        "name": "Aadir Arfath",
+        "email": "aadir2004@gmail.com"
+      },
+      {
+        "name": "Ajaz Ahammed C K",
+        "email": "Ajazahammedck@gmail.com"
+      },
+      {
+        "name": "Fathimath Dhaliya",
+        "email": "daliyadeutsch@gmail.com"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770820118904",
+    "title": "LEARNXCHANGE – Peer-to-Peer Skill Exchange Platform",
+    "department": "IT",
+    "shortDescription": "LearnXChange is a student-driven learning marketplace designed to enable peer-to-peer skill sharing within academic campuses. The platform allows students to learn practical, real-world skills from fe...",
+    "detailedDescription": "LearnXChange is a student-driven learning marketplace designed to enable peer-to-peer skill sharing within academic campuses. The platform allows students to learn practical, real-world skills from fellow students, while mentors can earn by teaching what they know. This creates a sustainable, skill-focused learning ecosystem that promotes collaborative learning, knowledge exchange, and student empowerment.\nThe platform supports both live and recorded learning sessions, ensuring flexibility and accessibility. With built-in trust mechanisms such as ratings, refunds, and a secure wallet system, LearnXChange ensures quality, fairness, and transparency in peer-led education.",
+    "techStack": "Hardware: Standard server/hosting infrastructure, personal computers, mobile devices\nSoftware: Web-based application (frontend & backend), database management system, GitHub for version control",
+    "breakthroughs": "Enabled a peer-led learning model within campuses\nIntegrated live and recorded skill-based sessions\nImplemented an in-platform wallet system for earning, spending, and withdrawals\nAdded refund mechanisms to ensure content quality and user trust",
+    "futureScope": "Expansion to multiple campuses and institutions\nMobile application development\nAI-based mentor recommendations and personalized learning paths\nIntegration of certifications and advanced analytics for skill tracking",
+    "students": [
+      {
+        "name": "Ajay Pushparaj",
+        "email": "ajay7pushparaj@gmail.com"
+      },
+      {
+        "name": "Ajaz Ahammed CK",
+        "email": "ajazahammedck@gmail.com"
+      },
+      {
+        "name": "Akash MP",
+        "email": "Akashmpnlr@gmail.com"
+      },
+      {
+        "name": "Aadir Arfath",
+        "email": "aadir2016@gmail.com"
+      }
+    ],
+    "links": {
+      "github": "https://github.com/ajaypushparaj5/learnXchange"
+    }
+  },
+  {
+    "id": "manual-1770853519527",
+    "title": "Metro Feeder Bus Route Analytics Dashboard",
+    "department": "IT",
+    "shortDescription": "A responsive web-based dashboard designed to visualize and analyze stop-wise metro revenue collections, ticket counts, payment modes, machine performance, and route-wise revenue trends.",
+    "detailedDescription": "This project is a web-based analytics dashboard designed to analyze Metro Feeder Bus routes and operational patterns. It visualizes passenger demand, peak-hour trends, and route performance using interactive charts and filters, helping transport planners make data-driven decisions for improving last-mile connectivity. The dashboard processes CSV and JSON ticketing data and presents interactive charts using React and Chart.js. Key features include date range filtering, cluster-wise and machine-wise breakdowns, dynamic route analytics, and a fully responsive user interface optimized for both desktop and mobile devices to support clear, data-driven decision making.",
+    "techStack": "Frontend: React.js, Tailwind CSS/Custom CSS, Chart.js, react-chartjs-2, React Router DOM.\nData Handling: JSON parsing (Excel → CSV).\nDevelopment & Deployment: Visual Studio Code, Netlify.",
+    "breakthroughs": "Created an interactive web dashboard for analyzing Metro Feeder Bus Operations.\nDeveloped a fully responsive user interface optimized for both desktop and mobile devices.\nImplemented dynamic route analytics, date range filtering, and cluster-wise/machine-wise breakdowns.\nTransformed spreadsheet data into interactive, real-time insights.",
+    "futureScope": "The document does not explicitly state future scope.",
+    "students": [
+      {
+        "name": "Nidhi S Krishna",
+        "email": "23it070nidhi@ug.cusat.ac.in",
+        "linkedin": "https://www.linkedin.com/in/nidhi-s-krishna-4648ab292"
+      },
+      {
+        "name": "Remeeta Simon",
+        "email": "remeetasimon04@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/remeeta-simon-ba07042b2"
+      },
+      {
+        "name": "Sona Siju",
+        "email": "sonasiju16@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/sona-siju-714aa8341"
+      },
+      {
+        "name": "Swathy V",
+        "email": "swathyvenu64@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/swathy-v-572256294"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770853616916",
+    "title": "NextStep",
+    "department": "IT",
+    "shortDescription": "NextStep – Your AI Career Guide",
+    "detailedDescription": "NextStep is an AI Career Guide designed to provide personalized guidance for students and early-career learners. Its key features include:\n- AI-Powered Career Roadmaps: Personalized step-by-step guidance\n- Skill Gap Analysis: Analyzes what a user needs to learn next\n- Structured Learning Paths: Helps achieve goals with clear milestones\n- Role-Based Guidance: Provides focused advice for specific dream jobs\n- Beginner-Friendly Flow: Optimized for new users\n- Progress-Oriented Tracking: Keeps users on course without being overwhelming\n- Modern & Responsive UI: Ensures a smooth experience across devices",
+    "techStack": "",
+    "breakthroughs": "Core features implemented include AI-Powered Career Roadmaps, Skill Gap Analysis, and a Beginner-Friendly Flow for career guidance.",
+    "futureScope": "Integrate with training programs (Academy Ready) for seamless learning.",
+    "students": [
+      {
+        "name": "Ashwin A",
+        "email": "Ashwin.a.nair7@gmail.com"
+      },
+      {
+        "name": "Adarsh Subhash",
+        "email": "adarshsubhashpulari2004@gmail.com"
+      },
+      {
+        "name": "Adwaith KS",
+        "email": "abinavdevabinav@gmail.com"
+      },
+      {
+        "name": "Abhinav AD",
+        "email": "adwaithks005@gmail.com"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770853834167",
+    "title": "PAY & PROMISE – GOAL ACCOUNTABILITY PLATFORM",
+    "department": "IT",
+    "shortDescription": "Pay & Promise is a goal-accountability platform designed to help users overcome procrastination through social pressure and meaningful stakes.",
+    "detailedDescription": "Pay & Promise is a goal-accountability platform designed to help users overcome procrastination through social pressure and meaningful stakes. By combining friendly competition within close circles and commitment-based goals, it turns intentions into consistent action.",
+    "techStack": "",
+    "breakthroughs": "Core features include:\n- Staked commitments to add real accountability to personal goals.\n- Social accountability through trusted circles and shared promises.\n- Evidence-based verification to track goal completion.\n- Smart settlements to ensure fairness and discipline.",
+    "futureScope": "",
+    "students": [
+      {
+        "name": "Ashbin",
+        "email": "ashputhusseri@gmail.com"
+      },
+      {
+        "name": "Ajay Sreenivasan",
+        "email": "ajaysreenivasan7@gmail.com"
+      },
+      {
+        "name": "Rahul Rattu",
+        "email": "rahulrattu1411@gmail.com"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770855883754",
+    "title": "POLYGLOT AI",
+    "department": "IT",
+    "shortDescription": "POLYGLOTAI is an AI system designed for multilingual document analysis, focusing on preserving visual hierarchy, reading text in different languages, and generating granular JSON output from complex and potentially skewed or low-resolution documents.",
+    "detailedDescription": "The POLYGLOTAI AI system is built on a multi-stage pipeline architecture. Its objectives for Stage-1 include developing a flexible solution for complex documents, preserving the visual hierarchy (headings, structures, tables, and charts), reading and understanding text in multiple languages, and generating a granular output in JSON format for easy reconstruction. The model must also handle skewed documents by finding the bounding box co-ordinates after de-skewing, and analyze other abnormalities like blur, missing sections, and low-resolution.",
+    "techStack": "Ghostscript (for PDF rasterization)\nYOLO model (trained on DocLayNet dataset for Layout Analysis)\nOCR engine (for Parallel Multilingual OCR)\ncv2.THRESH_OTSU (for Binarization)\ncv2.dilate (for Text Line Grouping)\ncv2.Gaussian Blur (for Sharpening/Denoising)",
+    "breakthroughs": "Developed a multi-stage pipeline architecture for AI document analysis.\nUtilizes a YOLO model trained on the DocLayNet dataset for document layout analysis.\nImplemented a robust deskewing pipeline that uses Otsu's thresholding (cv2.THRESH_OTSU) and morphological dilation (cv2.dilate) to calculate and apply a median angle for image correction.\nIncorporated a sharpening solution using cv2.Gaussian Blur with a (9, 9) kernel to reduce salt-and-pepper noise and minor blurring.",
+    "futureScope": "Retrain the model to accommodate list entries, as the current DocLayout dataset is missing them.\nTrain depth-aware models to give output for nested structures, such as a table inside a table or a figure inside a table.\nImprove the model for better skew and noise detection to handle more noisy and skewed images.",
+    "students": [
+      {
+        "name": "Roopesh",
+        "email": ""
+      },
+      {
+        "name": "Nandagopal Marar",
+        "email": ""
+      },
+      {
+        "name": "Shaheem",
+        "email": ""
+      },
+      {
+        "name": "Daliya",
+        "email": ""
+      },
+      {
+        "name": "Aboobacker",
+        "email": ""
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770854230016",
+    "title": "Quick Vantage (Python Flavor)",
+    "department": "IT",
+    "shortDescription": "A specialized utility tool designed to bring essential Lenovo Vantage hardware controls to the Linux operating system, offering better maintainability, a graphical interface, and extended feature support.",
+    "detailedDescription": "Quick Vantage is a utility tool that ports essential Lenovo Vantage hardware controls to the Linux operating system. Originally a shell script, it was ported to Python to offer better maintainability, a graphical interface, and extended feature support. It allows Linux users to easily manage hardware settings typically restricted to Windows. The application interfaces directly with system files to modify hardware parameters. It offers two modes of operation:\n1.  **Command-Line Interface (CLI):** Provides a text-based menu for quick toggles and status checks. It is run via terminal using `sudo python3 Quick-Vantage.py`.\n2.  **Graphical User Interface (GUI):** A visual dashboard built with PyQt6. It allows users to click buttons to toggle settings instead of remembering commands.",
+    "techStack": "Language: Python 3 (Core logic and system interfacing)\nGUI Framework: PyQt6 (Modern desktop interface)\nDeployment: Docker (Containerization support)\nDistribution: .deb packaging for easy installation on Debian/Ubuntu-based systems\nLicense: GNU General Public License v3.0",
+    "breakthroughs": "The tool includes the following key features:\n- **Battery Conservation Mode:** Limits charging to 60-80% to significantly extend battery lifespan.\n- **Function Lock Control:** Toggles the behavior of the Fn keys (media keys vs. function keys) without rebooting into BIOS.\n- **Keyboard Backlight:** Adjusts brightness levels directly from the software.\n- **System Monitoring:** Displays real-time CPU model, system temperature, and memory usage.\n- Developed both a Command-Line Interface (CLI) and a Graphical User Interface (GUI) using PyQt6.",
+    "futureScope": "The document does not explicitly state future scope.",
+    "students": [
+      {
+        "name": "sidharth kp",
+        "email": "Not specified"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770855604813",
+    "title": "SafePaste",
+    "department": "IT",
+    "shortDescription": "SafePaste is a cross-platform desktop application designed for secure, end-to-end encrypted text sharing between computers, prioritizing privacy over traditional online pastebins.",
+    "detailedDescription": "SafePaste is a cross-platform desktop application designed for secure text sharing between computers. Unlike traditional online pastebins, SafePaste prioritizes privacy by encrypting data locally on your device before it ever reaches the cloud. It ensures that sensitive information—like passwords, keys, or private messages—remains unreadable to anyone but the intended recipient. The application uses a simple Send and Receive workflow. To send, the user enters text in the SEND tab, the app encrypts the text locally, uploads the scrambled data to the database, and generates a unique Key: ID string. To receive, the recipient enters this Key: ID string in the RECEIVE tab on their device, which allows the app to fetch the encrypted data and use the key to decrypt and display the original text.",
+    "techStack": "Language: Python 3\nGUI Framework: PyQt6 (for a modern, responsive desktop interface)\nSecurity: cryptography library (Fernet symmetric encryption)\nBackend: Firebase Realtime Database (for temporary data storage)",
+    "breakthroughs": "Key Features include:\n- End-to-End Encryption: The server only ever sees encrypted gibberish; it never holds the decryption keys.\n- Cross-Platform: Runs seamlessly on Windows, macOS, and Linux.\n- Zero-Knowledge Architecture: Data is only accessible via the specific unique key generated for that session.\n- Uses the cryptography library with Fernet symmetric encryption for security.",
+    "futureScope": "The document does not explicitly state future scope.",
+    "students": [
+      {
+        "name": "Sidharth KP",
+        "email": ""
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770854666800",
+    "title": "UrbanVerve: A Smart Traffic Management and Emergency Vehicle Prioritization System",
+    "department": "IT",
+    "shortDescription": "An AI-powered system that uses real-time vision-based traffic density detection to dynamically adjust green signal times and incorporates an app-based geofencing feature to grant emergency vehicles a green light override, aiming to reduce congestion and improve critical response times.",
+    "detailedDescription": "UrbanVerve addresses the inefficiency of fixed-cycle traffic lights, which cause congestion and delay emergency services. The solution has two main parts: (1) **Traffic Density-Based Signal Control** using four cameras and computer vision (e.g., YOLOv8/YOLOv5 Nano) to estimate density and dynamically allocate green time, skipping lanes with zero vehicles. (2) **Emergency Vehicle Prioritization** via a lightweight Android app where drivers input destinations, and the app uses real-time geolocation (Google Maps/OpenStreetMap) to ping the signal controller and turn the upcoming junction's signal green within a 200-meter radius. (3) An optional **Obstruction Alert System** is planned to detect vehicles unmoved for 2–3 minutes and alert police.",
+    "techStack": "Computer vision models (YOLOv8, YOLOv5 Nano), Android-based app, Google Maps API, OpenStreetMap, OpenCV, Jetson Nano 4GB for hardware.",
+    "breakthroughs": "Core features include:\n- Dynamic green signal duration based on real-time vehicle density detection.\n- Signal skipping for lanes with zero vehicles to improve throughput.\n- Real-time emergency vehicle signal override (green light within 200m radius) using app-based geofencing.\n- Demonstrated improvement in emergency response time and congestion reduction in simulation.\n- Early warning alerts for road obstructions (time-permitting).",
+    "futureScope": "A modular solution designed for scalability and integration into a smart city infrastructure.",
+    "students": [
+      {
+        "name": "Adithyan S Vijayan",
+        "email": ""
+      },
+      {
+        "name": "Ashwin Menon",
+        "email": ""
+      },
+      {
+        "name": "Pooja C",
+        "email": ""
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770854935255",
+    "title": "BEHEMOTH",
+    "department": "MECH",
+    "shortDescription": "Team Behemoth is a student-led engineering team dedicated to developing practical, cost-effective, and high-impact engineering solutions for the agricultural sector.",
+    "detailedDescription": "Mission: To improve farm productivity through grounded innovation, affordability, and the transformation of engineering concepts into field-ready prototypes.\n\nPhilosophy: A problem-driven approach prioritizing functionality, durability, and cost-efficiency to address real-world farming challenges.\n\nValues:\n- Innovation & Affordability\n- Real-world Applicability\n- Durability\n- Technical Soundness\n- Social Responsibility",
+    "techStack": "Phases: Problem Identification, Modular Subsystem Design, Cost Analysis & Optimization, Prototyping & Fabrication, Iterative Validation, Field Testing",
+    "breakthroughs": "IGNITE 2025: Winner (IGNITE 25 Award (Innovation & Practical Engineering))\nTIFAN 2024: Finalist & Award Nominee (Best Cost-Effective Prototype)\nNational Tractor Design 2019: All India Rank 8 Overall (Overall Performance (AIR 5 in Design, AIR 11 in Durability))\nNational Tractor Design 2018: All India Rank 14 (Overall Performance)",
+    "futureScope": "Target: Upcoming TIFAN & National Innovation Platforms\n\nGoals:\n- Development of scalable agricultural tech\n- Modernization of Indian farming practices\n- Nurturing socially responsible engineers\n- Refinement of affordable mobility solutions",
+    "students": [],
+    "links": {}
+  },
+  {
+    "id": "manual-1770854943880",
+    "title": "ELEKTRA",
+    "department": "MECH",
+    "shortDescription": "Team Elektra is the official electric two-wheeler design team of CUSAT, dedicated to developing efficient, sustainable mobility solutions. The team focuses on designing and building high-performance electric vehicles through interdisciplinary engineering and hands-on innovation.",
+    "detailedDescription": "Mission: To design and manufacture a fully electric two-wheeler capable of meeting real-world performance requirements while fostering a collaborative culture of knowledge sharing.\n\nPhilosophy: “The future is electric” — a vision to contribute to sustainable mobility by building technical competency from the ground up.\n\nValues:\n- Sustainability\n- Interdisciplinary Collaboration\n- Technical Competency\n- Safety & Compliance\n- Hands-on Innovation",
+    "techStack": "Phases: Skill Development (Workshops), Design Calculations & Modeling, Subsystem Integration, Validation & Iterative Testing, Precision Fabrication, Final System Testing",
+    "breakthroughs": "Internal Milestone: Design Phase Completion (Project Timeline (October 2024))\nTeam Establishment: Formation (Inception (February 2024))\nPrototype Development: Functional Prototype (Realization (Theoretical to Functional))",
+    "futureScope": "Target: National Level SAE Competitions\n\nGoals:\n- Improve vehicle efficiency and performance\n- Develop advanced battery and control systems\n- Compete at higher national levels\n- Contribute to the transition toward sustainable transportation",
+    "students": [],
+    "links": {}
+  },
+  {
+    "id": "manual-1770886370432",
+    "title": "HERMES",
+    "department": "MECH",
+    "shortDescription": "Hermes is the official bicycle design team of CUSAT, focused on engineering high-performance, sustainable, human-powered vehicles.",
+    "detailedDescription": "Mission: Transform theoretical knowledge into practical, competition-ready bicycle systems.\n\nPhilosophy: A fusion of biomechanics, mechanical precision, endurance, and sustainable engineering.\n\nValues:\n- Performance Optimization\n- Sustainability\n- Manufacturability\n- Data-Driven Design\n- Team Collaboration",
+    "techStack": "Phases: Requirement Analysis, Design & CAD Modeling, Structural Simulation & Validation, Material Selection, Fabrication & Welding, Assembly & Integration, Testing & Performance Validation\n\nCAD: Siemens NX\nSimulation: ANSYS\nMaterials: Chromoly Steel\nManufacturing: Precision Machining, Welding, Frame Fabrication",
+    "breakthroughs": "BDC 7.0: All India Rank 3 (Dynamic Performance)\nBDC 6.0: All India Rank 1 Overall (Overall Performance)\nBDC 6.0: All India Rank 2 (Design)\nBDC 5.0: All India Rank 6 Overall (Overall Performance)",
+    "futureScope": "Target: SAEINDIA BDC 2025\n\nGoals:\n- Refined frame geometry\n- Improved durability and performance\n- Higher competitive benchmarks\n- Stronger innovation capability",
+    "students": [
+      {
+        "name": "Devananda J (Captain)"
+      },
+      {
+        "name": "Rishank H (Manager)"
+      },
+      {
+        "name": "Midlaj"
+      },
+      {
+        "name": "Jisnida"
+      },
+      {
+        "name": "Arjun"
+      },
+      {
+        "name": "Philomina"
+      },
+      {
+        "name": "Nikhil Jose"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770854841093",
+    "title": "MARUTSAKHA",
+    "department": "MECH",
+    "shortDescription": "Team Marutsakha is the official student aero design team of CUSAT, dedicated to the design, development, and testing of unmanned aerial vehicles (UAVs).",
+    "detailedDescription": "Mission: To translate complex theory into reliable real-world systems through precision, discipline, and hands-on engineering.\n\nPhilosophy: Bridging the gap between classroom learning and practical aerospace engineering through competitive design and fabrication.\n\nValues:\n- Engineering Justification\n- Technical Accountability\n- Multidisciplinary Collaboration\n- Design Optimization\n- Real-world Validation",
+    "techStack": "Phases: Conceptual Layout & Aero Feasibility, Structural Refinement, Advanced Simulation & Analysis, Fabrication & Assembly, Systems Integration, Dry Runs & Flight Testing",
+    "breakthroughs": "SAEISS Drone Development Challenge 2025: All India Rank 6 (Technical Presentation)\nSAEISS Drone Development Challenge 2025: All India Rank 10 (Innovation)\nSAEISS Drone Development Challenge 2024: All India Rank 3 (Regular Class)",
+    "futureScope": "Target: Future SAEISS DDC Editions\n\nGoals:\n- Strengthen design methodology\n- Expand experimental validation\n- Explore advanced UAV configurations\n- Develop industry-ready aerospace engineers",
+    "students": [],
+    "links": {}
+  },
+  {
+    "id": "manual-1770854954042",
+    "title": "STORM RACING",
+    "department": "MECH",
+    "shortDescription": "Storm Racing CUSAT is a student-driven motorsports engineering team from the School of Engineering, dedicated to designing, analyzing, and fabricating high-performance racing machines.",
+    "detailedDescription": "Mission: To design and build high-performance off-road go-karts while providing students with exposure to mechanical design, manufacturing, testing, and project management.\n\nPhilosophy: Bridging the gap between classroom knowledge and real automotive engineering through hands-on motorsport experience.\n\nValues:\n- Innovation\n- Technical Learning\n- Teamwork\n- Motorsports Excellence\n- Engineering Adaptability",
+    "techStack": "Phases: Concept Generation & Research, CAD Modeling & Simulation, Structural Analysis, Chassis Fabrication & Welding, Component Assembly, Static Inspection Readiness, Track Testing & Validation",
+    "breakthroughs": "DKDC Season 2: All India Rank 6 (Overall Performance)\nDKDC Season 2: All India Rank 4 (Design Evaluation)",
+    "futureScope": "Target: Upcoming National Karting Challenges\n\nGoals:\n- Enhance vehicle reliability and fabrication quality\n- Advance engineering analysis methods\n- Maintain high standards in design and safety\n- Continue providing real-world engineering exposure",
+    "students": [],
+    "links": {}
+  },
+  {
+    "id": "manual-1770854962662",
+    "title": "TARUSA MOTORSPORT",
+    "department": "MECH",
+    "shortDescription": "Tarusa Motorsport is the official all-terrain vehicle design and development team of the School of Engineering, CUSAT, dedicated to the design, analysis, fabrication, and validation of high-performance off-road vehicles.",
+    "detailedDescription": "Mission: To develop competition-ready ATVs by integrating technical knowledge, teamwork, and problem-solving under real-world constraints.\n\nPhilosophy: Bridging the gap between classroom learning and practical automotive engineering through full-scale industrial product development cycles.\n\nValues:\n- Engineering Discipline\n- Safety & Compliance\n- Cost Optimization\n- Manufacturability\n- Reliability",
+    "techStack": "Phases: Performance Review & Concept Planning, Detailed Design (CAD) & Analysis, Virtual Assembly & Interference Check, Manufacturing & Fabrication, System Integration, Validation (Static & Dynamic Testing)",
+    "breakthroughs": "hBAJA SAEINDIA 2026: All India Rank 1 (3D Print Sync Event)\nhBAJA SAEINDIA 2026: All India Rank 3 (Cost Event)\nhBAJA SAEINDIA 2026: All India Rank 9 (Static Events)\nhBAJA SAEINDIA 2026: Overall Rank 13 (among 21 teams) (Overall Performance)",
+    "futureScope": "Target: Future SAEINDIA Competitions\n\nGoals:\n- Implementation of lightweight structural design\n- Adoption of advanced manufacturing techniques\n- Improved vehicle dynamics\n- Enhanced validation methods",
+    "students": [
+      {
+        "name": "Nadec Biju (Captain)"
+      }
+    ],
+    "links": {}
+  },
+  {
+    "id": "manual-1770854972998",
+    "title": "YETI RACING",
+    "department": "MECH",
+    "shortDescription": "Team Yeti Racing is a premier student-led automotive engineering team from the School of Engineering, CUSAT, dedicated to designing, developing, and manufacturing formula-style race cars.",
+    "detailedDescription": "Mission: To design and build custom lightweight formula-style race cars inspired by Formula 1 engineering principles for national-level competitions.\n\nPhilosophy: A strong culture of dedication, collaboration, and hands-on engineering practice driven by continuous improvement.\n\nValues:\n- Performance\n- Cost Efficiency\n- Safety\n- Reliability\n- Innovation",
+    "techStack": "Phases: Goal Definition & Improvement Identification, Calculations & Simulations, Detailed CAD Modeling, Chassis Fabrication (Cutting, Notching, Welding), Assembly & Subsystem Integration, Trial Runs & Validation",
+    "breakthroughs": "Formula Bharat 2025: Overall Champion (1st Place) (Combustion Category)\nFormula Bharat 2025: 1st Place (Dynamics, Endurance, and Efficiency Events)\nFormula Bharat 2025: 7th Place (Engineering Design)\nSAE SUPRA 2024: Overall Rank 9 (Overall Performance)\nSAE SUPRA 2024: 3rd Place (Cost & Manufacturing)\nFormula Bharat 2026: Overall Rank 11 (Combustion Category)",
+    "futureScope": "Target: Upcoming Formula Student Competitions\n\nGoals:\n- Continuous technical improvement\n- Maintaining competitive force in student motorsports\n- Refining vehicle generations through iterative analysis",
+    "students": [],
+    "links": {}
+  }
+]

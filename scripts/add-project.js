@@ -133,7 +133,7 @@ async function getExistingProjects() {
 }
 
 async function main() {
-    const inputFile = './project_input.txt';
+    const inputFile = process.argv[2] || './project_input.txt';
     if (!fs.existsSync(inputFile)) {
         console.error(`${inputFile} not found!`);
         return;
@@ -143,8 +143,15 @@ async function main() {
     console.log('Parsing input file...');
 
     let newProject;
+    
+    // Helper to sanitize JSON (remove trailing commas)
+    const sanitizeJson = (str) => {
+        return str.replace(/,(\s*[}\]])/g, '$1');
+    };
+
     try {
-        const jsonData = JSON.parse(content);
+        const cleanedContent = sanitizeJson(content);
+        const jsonData = JSON.parse(cleanedContent);
         console.log('Detected JSON input. Mapping to Project schema...');
         newProject = {
             id: 'manual-' + Date.now().toString(),
